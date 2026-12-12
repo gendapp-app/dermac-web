@@ -3,9 +3,9 @@
   "titulo": "Tipos de grasa y su uso",
   "descripcion": "Grados NLGI y tipos de espesante: temperatura y aplicación típica",
   "categoria": "tablas",
-  "estado": "provisoria",
+  "estado": "validada",
   "palabras_clave": ["lubricante", "lubricacion", "NLGI", "litio", "poliurea", "calcio", "rodamiento", "engrase", "espesante"],
-  "nota": "Sin marcas. Las temperaturas son orientativas y dependen del aceite base y de los aditivos. No mezclar grasas de distinto espesante sin verificar que sean compatibles (por ejemplo, poliurea con litio suele ser incompatible). Manda la que indica el fabricante. PENDIENTE DE VALIDAR.",
+  "nota": "Sin marcas. Las temperaturas son orientativas y dependen del aceite base y de los aditivos. No mezclar grasas de distinto espesante sin verificar que sean compatibles (por ejemplo, poliurea con litio suele ser incompatible). Manda la que indica el fabricante.",
   "columnas": [
     {"id": "nombre", "titulo": "Grasa"},
     {"id": "familia", "titulo": "Familia"},

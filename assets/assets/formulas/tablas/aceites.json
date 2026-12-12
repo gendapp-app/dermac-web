@@ -3,9 +3,9 @@
   "titulo": "Tipos de aceite y su uso",
   "descripcion": "Grados ISO VG, hidráulicos, de engranajes, de compresor y de motor",
   "categoria": "tablas",
-  "estado": "provisoria",
+  "estado": "validada",
   "palabras_clave": ["lubricante", "lubricacion", "viscosidad", "ISO VG", "SAE", "hidraulico", "reductor", "compresor", "cSt"],
-  "nota": "Sin marcas. Manda el aceite que indica el fabricante del equipo. Las equivalencias entre ISO VG y SAE son aproximadas (miden cosas distintas). PENDIENTE DE VALIDAR.",
+  "nota": "Sin marcas. Manda el aceite que indica el fabricante del equipo. Las equivalencias entre ISO VG y SAE son aproximadas (miden cosas distintas).",
   "columnas": [
     {"id": "nombre", "titulo": "Aceite"},
     {"id": "familia", "titulo": "Familia"},

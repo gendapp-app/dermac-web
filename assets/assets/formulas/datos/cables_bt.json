@@ -1,6 +1,6 @@
 {
-  "estado": "provisoria",
-  "fuente": "Corriente admisible: IEC 60364-5-52, tablas B.52.2 a B.52.5 (métodos A1, A2, B1, B2, C y D) y B.52.10/B.52.12 (método E), base de la AEA 90364-5-52; referencia 30 °C en aire y 20 °C en suelo (resistividad térmica 2,5 K·m/W). Factores por temperatura: tablas B.52.14 y B.52.15. Resistencia en continua a 20 °C: IEC 60228, conductores clase 2. Reactancia: valores típicos de cables multipolares de baja tensión. PENDIENTE DE VALIDAR POR IGNACIO.",
+  "estado": "validada",
+  "fuente": "Corriente admisible: IEC 60364-5-52, tablas B.52.2 a B.52.5 (métodos A1, A2, B1, B2, C y D) y B.52.10/B.52.12 (método E), base de la AEA 90364-5-52; referencia 30 °C en aire y 20 °C en suelo (resistividad térmica 2,5 K·m/W). Factores por temperatura: tablas B.52.14 y B.52.15. Resistencia en continua a 20 °C: IEC 60228, conductores clase 2. Reactancia: valores típicos de cables multipolares de baja tensión.",
   "secciones": [1.5, 2.5, 4, 6, 10, 16, 25, 35, 50, 70, 95, 120, 150, 185, 240, 300],
   "temperatura_caida_c": 70,
   "alfa": {"cu": 0.00393, "al": 0.00403},

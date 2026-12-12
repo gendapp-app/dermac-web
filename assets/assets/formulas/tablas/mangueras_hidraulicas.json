@@ -3,9 +3,9 @@
   "titulo": "Presión de trabajo de mangueras hidráulicas",
   "descripcion": "SAE 100R1, R2, R12, R13 y R15 por medida",
   "categoria": "mecanica",
-  "estado": "provisoria",
+  "estado": "validada",
   "palabras_clave": ["manguera", "flexible", "SAE", "J517", "1SN", "2SN", "hidraulica", "presion", "malla"],
-  "nota": "Presión máxima de trabajo según SAE J517 (la de rotura es 4 veces la de trabajo). Manda la que indica el fabricante en la manguera. PENDIENTE DE VALIDAR.",
+  "nota": "Presión máxima de trabajo según SAE J517 (la de rotura es 4 veces la de trabajo). Manda la que indica el fabricante en la manguera.",
   "columnas": [
     {"id": "nombre", "titulo": "Manguera"},
     {"id": "tipo", "titulo": "Tipo"},

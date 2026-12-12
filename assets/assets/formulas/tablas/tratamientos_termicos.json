@@ -3,9 +3,9 @@
   "titulo": "Tratamientos térmicos",
   "descripcion": "Qué es cada uno, para qué se usa y cómo se indica en un plano",
   "categoria": "tablas",
-  "estado": "provisoria",
+  "estado": "validada",
   "palabras_clave": ["acero", "dureza", "HRC", "HV", "plano", "temple", "revenido", "cementado", "nitrurado", "recocido"],
-  "nota": "Orientativo. Las durezas y profundidades dependen del acero y de la pieza: manda lo que indica el plano o el fabricante. PENDIENTE DE VALIDAR.",
+  "nota": "Orientativo. Las durezas y profundidades dependen del acero y de la pieza: manda lo que indica el plano o el fabricante.",
   "columnas": [
     {"id": "nombre", "titulo": "Tratamiento"},
     {"id": "tipo", "titulo": "Tipo"},

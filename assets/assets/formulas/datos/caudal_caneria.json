@@ -1,0 +1,39 @@
+{
+  "fuente_canos": "Caño de acero al carbono, diámetro exterior y espesor según ASME B36.10M (Schedule 40 y 80). interior_mm = exterior - 2 · espesor.",
+  "canos": [
+    {"nominal": "1/4\"", "exterior_mm": 13.7, "sch40_mm": 2.24, "sch80_mm": 3.02},
+    {"nominal": "3/8\"", "exterior_mm": 17.1, "sch40_mm": 2.31, "sch80_mm": 3.20},
+    {"nominal": "1/2\"", "exterior_mm": 21.3, "sch40_mm": 2.77, "sch80_mm": 3.73},
+    {"nominal": "3/4\"", "exterior_mm": 26.7, "sch40_mm": 2.87, "sch80_mm": 3.91},
+    {"nominal": "1\"", "exterior_mm": 33.4, "sch40_mm": 3.38, "sch80_mm": 4.55},
+    {"nominal": "1 1/4\"", "exterior_mm": 42.2, "sch40_mm": 3.56, "sch80_mm": 4.85},
+    {"nominal": "1 1/2\"", "exterior_mm": 48.3, "sch40_mm": 3.68, "sch80_mm": 5.08},
+    {"nominal": "2\"", "exterior_mm": 60.3, "sch40_mm": 3.91, "sch80_mm": 5.54},
+    {"nominal": "2 1/2\"", "exterior_mm": 73.0, "sch40_mm": 5.16, "sch80_mm": 7.01},
+    {"nominal": "3\"", "exterior_mm": 88.9, "sch40_mm": 5.49, "sch80_mm": 7.62},
+    {"nominal": "4\"", "exterior_mm": 114.3, "sch40_mm": 6.02, "sch80_mm": 8.56},
+    {"nominal": "5\"", "exterior_mm": 141.3, "sch40_mm": 6.55, "sch80_mm": 9.53},
+    {"nominal": "6\"", "exterior_mm": 168.3, "sch40_mm": 7.11, "sch80_mm": 10.97},
+    {"nominal": "8\"", "exterior_mm": 219.1, "sch40_mm": 8.18, "sch80_mm": 12.70},
+    {"nominal": "10\"", "exterior_mm": 273.0, "sch40_mm": 9.27, "sch80_mm": 15.09},
+    {"nominal": "12\"", "exterior_mm": 323.8, "sch40_mm": 10.31, "sch80_mm": 17.48},
+    {"nominal": "14\"", "exterior_mm": 355.6, "sch40_mm": 11.13, "sch80_mm": 19.05},
+    {"nominal": "16\"", "exterior_mm": 406.4, "sch40_mm": 12.70, "sch80_mm": 21.44},
+    {"nominal": "18\"", "exterior_mm": 457.0, "sch40_mm": 14.27, "sch80_mm": 23.83},
+    {"nominal": "20\"", "exterior_mm": 508.0, "sch40_mm": 15.09, "sch80_mm": 26.19},
+    {"nominal": "24\"", "exterior_mm": 610.0, "sch40_mm": 17.48, "sch80_mm": 30.96}
+  ],
+  "velocidades": {
+    "estado": "provisoria",
+    "fuente": "Valores típicos de la bibliografía de hidráulica y neumática industrial. PENDIENTES DE VALIDAR POR IGNACIO.",
+    "nota": "Velocidad más baja: menos pérdida de carga y menos ruido, pero caño más grande. Manda lo que indique el fabricante del equipo.",
+    "lista": [
+      {"fluido": "Agua (impulsión de bomba)", "minima": 1, "maxima": 3},
+      {"fluido": "Agua (succión de bomba)", "minima": 0.5, "maxima": 1.5},
+      {"fluido": "Hidráulica: línea de presión", "minima": 3, "maxima": 6},
+      {"fluido": "Hidráulica: retorno", "minima": 2, "maxima": 4},
+      {"fluido": "Hidráulica: succión de la bomba", "minima": 0.6, "maxima": 1.2},
+      {"fluido": "Aire comprimido (línea principal)", "minima": 6, "maxima": 10}
+    ]
+  }
+}

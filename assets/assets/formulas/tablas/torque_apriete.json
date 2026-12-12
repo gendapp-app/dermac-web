@@ -3,7 +3,7 @@
  "titulo": "Torque de apriete de tornillos métricos",
  "descripcion": "M3 a M30, clases 8.8, 10.9 y 12.9, en seco (μ = 0,14) y lubricado (μ = 0,10)",
  "categoria": "mecanica",
- "estado": "provisoria",
+ "estado": "validada",
  "palabras_clave": [
   "bulon",
   "tornillo",
@@ -14,7 +14,7 @@
   "llave",
   "rosca"
  ],
- "nota": "Calculado con la VDI 2230 (precarga al 90 % del límite elástico, cabeza hexagonal y agujero medio). Coeficiente de rozamiento μ en seco: 0,14 (acero negro o fosfatado, sin lubricar). Lubricado: μ = 0,10 (aceite o grasa). Si el fabricante del equipo indica otro torque, manda el del fabricante. PENDIENTE DE VALIDAR: comparar con la tabla de la planta.",
+ "nota": "Calculado con la VDI 2230 (precarga al 90 % del límite elástico, cabeza hexagonal y agujero medio). Coeficiente de rozamiento μ en seco: 0,14 (acero negro o fosfatado, sin lubricar). Lubricado: μ = 0,10 (aceite o grasa). Si el fabricante del equipo indica otro torque, manda el del fabricante.\n\nRosca gruesa: mayor paso; uso general y estructuras. Rosca fina: menor paso; más resistente al aflojamiento, para automotores, precisión y zonas con vibración.",
  "columnas": [
   {
    "id": "nombre",
@@ -22,16 +22,17 @@
   },
   {
    "id": "rosca",
-   "titulo": "Rosca"
+   "titulo": "Medida"
   },
   {
    "id": "paso",
    "titulo": "Paso",
-   "unidad": "mm"
+   "unidad": "mm",
+   "corto": "Paso"
   },
   {
    "id": "tipo_paso",
-   "titulo": "Tipo de paso"
+   "titulo": "Rosca"
   },
   {
    "id": "clase",
@@ -62,6 +63,7 @@
  ],
  "columna_titulo": "nombre",
  "columnas_resumen": [
+  "paso",
   "seco",
   "lubricado"
  ],
