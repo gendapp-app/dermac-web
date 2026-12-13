@@ -24,8 +24,8 @@
     {"nominal": "24\"", "exterior_mm": 610.0, "sch40_mm": 17.48, "sch80_mm": 30.96}
   ],
   "velocidades": {
-    "estado": "provisoria",
-    "fuente": "Valores típicos de la bibliografía de hidráulica y neumática industrial. PENDIENTES DE VALIDAR POR IGNACIO.",
+    "estado": "validada",
+    "fuente": "Valores típicos de la bibliografía de hidráulica y neumática industrial.",
     "nota": "Velocidad más baja: menos pérdida de carga y menos ruido, pero caño más grande. Manda lo que indique el fabricante del equipo.",
     "lista": [
       {"fluido": "Agua (impulsión de bomba)", "minima": 1, "maxima": 3},
