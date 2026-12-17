@@ -1,7 +1,7 @@
 {
  "id": "torque-apriete",
- "titulo": "Torque de apriete de tornillos métricos",
- "descripcion": "M3 a M30, clases 8.8, 10.9 y 12.9, en seco (μ = 0,14) y lubricado (μ = 0,10)",
+ "titulo": "Torque de apriete",
+ "descripcion": "Tornillos métricos M3 a M30, clases 8.8, 10.9 y 12.9, en seco (μ = 0,14) y lubricado (μ = 0,10)",
  "categoria": "mecanica",
  "estado": "validada",
  "palabras_clave": [
@@ -14,7 +14,8 @@
   "llave",
   "rosca"
  ],
- "nota": "Calculado con la VDI 2230 (precarga al 90 % del límite elástico, cabeza hexagonal y agujero medio). Coeficiente de rozamiento μ en seco: 0,14 (acero negro o fosfatado, sin lubricar). Lubricado: μ = 0,10 (aceite o grasa). Si el fabricante del equipo indica otro torque, manda el del fabricante.\n\nRosca gruesa: mayor paso; uso general y estructuras. Rosca fina: menor paso; más resistente al aflojamiento, para automotores, precisión y zonas con vibración.",
+ "nota": "Si el fabricante del equipo indica otro torque, manda el del fabricante.",
+ "explicacion": "Calculado con la VDI 2230 (precarga al 90 % del límite elástico, cabeza hexagonal y agujero medio). Coeficiente de rozamiento μ en seco: 0,14 (acero negro o fosfatado, sin lubricar). Lubricado: μ = 0,10 (aceite o grasa).\n\nRosca gruesa: mayor paso; uso general y estructuras. Rosca fina: menor paso; más resistente al aflojamiento, para automotores, precisión y zonas con vibración.",
  "columnas": [
   {
    "id": "nombre",
